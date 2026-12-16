@@ -5,7 +5,7 @@ Version: 0.3.2
 Date: 2026-08-31
 Authors@R: c(
               person("Julien", "Brun", 
-                 email = "julien.brun@alumni.duke.edu", 
+                 email = "brunj7@proton.me", 
                  comment = c(ORCID = "0000-0002-7751-6238"),
                  role = c("cre", "aut")),
               person("Irene", "Steves", 
